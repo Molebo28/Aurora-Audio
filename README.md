@@ -29,8 +29,6 @@ bash AuroraDesktop-0.30.1-linux-x64-setup.run
 
 **Open-source software.** Aurora uses libraries from projects including FFmpeg, Qt, and AndroidX Media3. Each component keeps its own license. The desktop builds include third-party notices and license texts. [FFmpeg licensing](https://ffmpeg.org/legal.html) · [Qt licensing](https://doc.qt.io/qt-6/licensing.html) · [AndroidX Media3 license](https://github.com/androidx/media/blob/release/LICENSE)
 
-The Android 2.12.4 APK should be offered alongside its matching codec source archive, `Aurora-2.12.1-codec-source.zip`. The archive includes the codec source and instructions for rebuilding or replacing the libraries.
-
 ## Feedback
 
 If you run into a problem, include your Aurora version, your device or operating system, and what you were doing when it happened. Leave out personal file paths, passwords, and pairing codes from any screenshots or logs you share.
